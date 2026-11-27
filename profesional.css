@@ -143,3 +143,22 @@ body.profesional > .skip { z-index: 3; }
 .status-current { color: #73dedb; background: #16363c; }
 .status-studying { color: #b7ceff; background: #243451; }
 .status-completed { color: #9ce5b7; background: #1b392e; }
+
+.professional-grid-four,
+.professional-projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.professional-projects .professional-status { align-self: flex-start; }
+.professional-projects .project-stack {
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top: .6rem;
+  font-size: .85rem;
+}
+@media (min-width: 1100px) {
+  .professional-grid-four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
+  .professional-grid-four,
+  .professional-projects { grid-template-columns: minmax(0, 1fr); }
+}
