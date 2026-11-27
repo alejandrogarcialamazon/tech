@@ -11,7 +11,7 @@ El sitio reúne mi trayectoria en tecnología desde 1999, con foco en administra
 - `index.html` contiene la portada y las secciones del perfil.
 - `styles.css` define los estilos base y `profesional.css` el diseño de la variante Profesional.
 - `assets/retrato.webp` es el retrato de la portada.
-- [CV en PDF](Alejandro_Garcia_Lamazon_SRE_Devops.pdf) conserva su URL de descarga.
+- [CV en PDF](Alejandro_Garcia_Lamazon_SysAdmin-SRE-Devops.pdf) es la versión descargable del currículum.
 
 ## Vista local
 
