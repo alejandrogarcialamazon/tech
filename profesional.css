@@ -162,3 +162,36 @@ body.profesional > .skip { z-index: 3; }
   .professional-grid-four,
   .professional-projects { grid-template-columns: minmax(0, 1fr); }
 }
+
+.professional-infra { grid-template-columns: minmax(0, 1fr); }
+.infra-detail { max-width: 960px; }
+.infra-detail .infra-intro { padding-block: clamp(2rem, 6vw, 4rem); }
+.infra-detail h1 { font-size: clamp(2.1rem, 6vw, 4rem); }
+.infra-architecture {
+  margin-top: 1.25rem;
+  padding: clamp(.9rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--paper);
+}
+.infra-architecture figcaption { font-weight: 700; }
+.infra-architecture .infra-foundation {
+  margin-block: .75rem;
+  padding: .65rem;
+  border: 1px solid #4d8c93;
+  border-radius: .4rem;
+  color: var(--accent);
+}
+.infra-architecture dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  gap: .65rem;
+}
+.infra-architecture dl > div {
+  padding: .65rem;
+  border-inline-start: 2px solid #4d8c93;
+  background: var(--bg);
+}
+.infra-architecture dt { color: var(--muted); font-size: .85rem; }
+.infra-steps { padding-inline-start: 1.4rem; }
+.infra-steps li + li { margin-top: .65rem; }

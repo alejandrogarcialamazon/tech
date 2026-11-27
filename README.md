@@ -11,6 +11,7 @@ También reúne proyectos de infraestructura de IA local, integración de agente
 ## Archivos del sitio
 
 - `index.html` contiene la portada y las secciones del perfil.
+- [Laboratorio IT en Acción](https://alejandrogarcialamazon.github.io/tech/laboratorio.html) describe la arquitectura del laboratorio, el backup de BookStack y una práctica de diagnóstico de red.
 - `styles.css` define los estilos base y `profesional.css` el diseño de la variante Profesional.
 - `assets/retrato.webp` es el retrato de la portada.
 - [CV en PDF](Alejandro_Garcia_Lamazon_IA-SysAdmin-SRE-Devops.pdf) es la versión descargable del currículum.
