@@ -1,32 +1,24 @@
-# Portfolio Técnico y Recursos de Infraestructura IT
+# Perfil profesional de Alejandro García Lamazón
 
-Bienvenido al repositorio central de recursos técnicos, configuraciones y automatizaciones de mi entorno profesional. Aquí documento y comparto implementaciones prácticas relacionadas con infraestructura, observabilidad y procesos DevOps.
+**SysAdmin | SRE | Devops | Observability**
 
-## Sobre mí
-Soy Alejandro García Lamazón, un profesional de IT con un enfoque constante en la confiabilidad, la automatización y el liderazgo técnico. A continuación, destaco los tres pilares de mi trayectoria actual:
+[Sitio en GitHub Pages](https://alejandrogarcialamazon.github.io/tech/)
 
-### 1. SRE Release Engineer
-Actualmente me desempeño como **SRE Release Engineer**, donde mi foco principal es la gestión integral de releases y el mantenimiento de pipelines de CI/CD. Mi labor consiste en optimizar la construcción, pruebas y despliegue de software, garantizando entornos estables y una resolución de problemas eficiente a través de la automatización.
+El sitio reúne mi trayectoria en tecnología desde 1999, con foco en administración de sistemas, confiabilidad, automatización de despliegues, observabilidad y liderazgo técnico. Incluye experiencia laboral, docencia en ISTEA / Educación IT, tecnologías, formación, certificaciones y contacto.
 
-### 2. Docente en ISTEA
-Paralelamente, ejerzo la docencia en el **Instituto Superior Tecnológico Empresarial Argentino (ISTEA)**, donde dicto tres materias clave para la formación de nuevos profesionales:
-*   Redes de Datos I
-*   Redes de Datos II
-*   Sistemas Operativos I
+## Archivos del sitio
 
-Mi rol abarca desde el diseño de temarios y casos prácticos hasta la evaluación de conocimientos, aportando mi experiencia de campo al proceso educativo.
+- `index.html` contiene la portada y las secciones del perfil.
+- `styles.css` define los estilos base y `profesional.css` el diseño de la variante Profesional.
+- `assets/retrato.webp` es el retrato de la portada.
+- [CV en PDF](Alejandro_Garcia_Lamazon_SRE_Devops.pdf) conserva su URL de descarga.
 
-### 3. Trayectoria en Infraestructura IT (+25 años)
-Cuento con una sólida carrera iniciada en el año **2000**. Mi experiencia ha evolucionado desde el soporte técnico y administración de servidores (Novell/Windows) hasta el liderazgo técnico y la arquitectura de soluciones. He transitado por diversos entornos (On-Premise y Cloud), integrando tecnologías de virtualización, redes Cisco/Mikrotik, bases de datos y plataformas de observabilidad como Zabbix y Grafana.
+## Vista local
 
----
+Desde la raíz del repositorio, ejecutá:
 
-## Contenido del Repositorio
-En este espacio encontrarán una selección de mis configuraciones y herramientas, incluyendo:
-*   **Docker Compose:** Definiciones de contenedores para despliegue de servicios.
-*   **Scripts de Automatización:** Herramientas desarrolladas principalmente en Bash y Groovy.
-*   **Zabbix:** Templates y configuraciones personalizadas para observabilidad.
+```bash
+python3 -m http.server 8000
+```
 
----
-
-*Para más detalles sobre mi perfil, experiencia completa y certificaciones, visita mi [sitio web profesional](https://alejandrogarcialamazon.github.io/tech/).*
+Abrí [localhost:8000](http://localhost:8000/). El sitio usa HTML y CSS estáticos y puede publicarse desde la raíz de `main` en GitHub Pages. Los recursos usan rutas relativas para que funcionen bajo `/tech/`.
